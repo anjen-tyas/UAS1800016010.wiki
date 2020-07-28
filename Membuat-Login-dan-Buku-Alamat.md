@@ -89,4 +89,49 @@ gambar 5
 Pada tahap ini, saya tidak berhasil untuk menyambungkan angular terhadap rest api yang telah saya buat, sehingga saya memutuskan untuk memakai rest-api milik pak farid suryanto yang pernah dibagikan untuk di gunakan pada project praktikum tentang buku alamat. Sehingga rest-api-ci4 yang telah saya buat tidak saya gunakan.
 
 ### Hasil dari project uas saya ###
-1. Tampilan 
+1. Tampilan awal 
+gambar 1
+2. Menambah data
+
+Untuk menambah data klik "Tambah Alamat"
+gambar 2
+Setelah itu akan muncul dialog Tambah Alamat, Isilah dengan data yang diinginkan
+
+gambar 3
+
+Lalu, akan muncul alert seperti berikut ini saat data berhasil di tambahkan
+
+gambar 4
+Dan data baru yang telah di buat akan muncul pada list seperti di bawah ini
+gambar 5
+
+3. Melihat detail data
+Untuk melihat detail, buka trigger di samping data yang akan di lihat, kemudian klik "detail"
+gambar 6
+
+Setelah itu akan muncul dialog Detail Data seperti di bawah ini : 
+gambar 7
+4. Mengedit data
+
+Untuk mengedit data, buka trigger di samping data yang akan di edit, kemudian klik "edit"
+
+gambar 6
+Setelah itu edit data sesuai dengan yang diinginkan, dan klik "simpan", maka secara otomtis data akan muncul pada list daftar alamat dan juga tersimpan pada Mysql database.
+
+gambar 8
+
+Dan data baru yang telah di buat akan muncul pada list seperti di bawah ini
+gambar9
+
+5. Menghapus data
+
+Untuk menghapus data, buka trigger di samping data yang akan di hapus, kemudian klik "delete"
+
+gambar 6
+
+Setelah itu, akan muncul dialog konfirmasi hapus, jika yakin untuk menghapus data, maka klik "ya, hapus!"
+
+gambar 10
+Setelah itu, secara otomtis data akan terhapus pada list daftar alamat dan juga terhapus pada Mysql database.
+
+gambar 11
