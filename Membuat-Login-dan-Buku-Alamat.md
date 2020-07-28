@@ -54,4 +54,39 @@ gambar 12
 
 ### B. Membuat Login Form ### 
 
-Setelah membuat program buku alamat, selanjutnya adalah membuat 
+Setelah membuat program buku alamat, selanjutnya adalah membuat halaman login, namun dikarenakan eror dan login tidak dapat tersambung dengan buku alamat, maka langkah-langkah yang dibuat adalah sebagai berikut :
+1. Membuat component "login" dengan perintah "ng g c login"
+2. Setelah itu menambahkan desain pada login.component.html dengan codingan seperti di bawah ini : 
+gambar 13
+
+Halaman login yang telah dibuat seharusnya menjadi seperti ini : 
+gambar login
+
+dan button "masuk" jika username dan password terdaftar maka akan dapat mengakses buku alamat tersebut, namun routing tidak berhasil, dan terjadi eror, sehingga saat localhost:4200 aktif maka akan otomatis masuk ke dalam aplikasi buku alamat". Sehingga saya tidak bisa mengakses login form.
+
+### Membuat Rest-api-CI4 ###
+Setelah membuat angular, saya melanjutkan dengan membuat rest api menggunakan codeigniter 4, langkah-langkah yang saya kerjakan adalah sebagai berikut : 
+1. Langkah pertama adalah membuat database dan table nya, disini saya membuat database dengan nama "dbrest" dengan tabel "alamat", dan "user".
+gambar 14, 15
+
+2. Mengisntall CodeIgniter 4, lalu exstract dan ubah namanya menjadi rest-api-ci4 dan simpan pada file c:/xampp/htdocs/
+3. Selanjutnya membuat koneksi ke dalam database dengan cara buke file "Database.php" yang berada dalam folder "app/Config", kemudian mengubah kode menjadi seperti di bawah ini : 
+gambar 1
+
+4. Kemudian ubahlah file "env", menjadi ".env", lalu ubahlah production menjadi development : 
+gambar 2
+
+5. Lalu membuat file Model dengan nama "ProductModel.php" yang berada pada folder "app/Models" dengan kode sebagai berikut : 
+gambar 3
+
+6. Setelah itu membuat file Controllers dengan nama "Products.php" yang berada pada folder "app/Controllers" dengan kode sebagai berikut : 
+gambar 4 - 4c
+
+7. Setelah membuat file controllers, selanjutnya membuat konfigurasi router dengan cara buka file "Router.php" yang ada pada folder "app/Config", lalu ubahlah kodingan menjadi seperti di bawah ini : 
+gambar 5
+
+### Menghubungkan rest-api ke dalam angular ###
+Pada tahap ini, saya tidak berhasil untuk menyambungkan angular terhadap rest api yang telah saya buat, sehingga saya memutuskan untuk memakai rest-api milik pak farid suryanto yang pernah dibagikan untuk di gunakan pada project praktikum tentang buku alamat. Sehingga rest-api-ci4 yang telah saya buat tidak saya gunakan.
+
+### Hasil dari project uas saya ###
+1. Tampilan 
