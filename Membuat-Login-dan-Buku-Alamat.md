@@ -159,7 +159,7 @@ Setelah itu edit data sesuai dengan yang diinginkan, dan klik "simpan", maka sec
 
 Dan data baru yang telah di buat akan muncul pada list seperti di bawah ini
 
-![9](https://user-images.githubusercontent.com/62319995/88672306-81c45b80-d111-11ea-95a7-304af3713df5.JPG)
+![9](https://user-images.githubusercontent.com/62319995/88674229-c0f3ac00-d113-11ea-8dd4-0c7b00a37bdc.JPG)
 
 5. Menghapus data
 Untuk menghapus data, buka trigger di samping data yang akan di hapus, kemudian klik "delete"
