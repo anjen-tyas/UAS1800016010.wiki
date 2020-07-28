@@ -84,7 +84,8 @@ Setelah membuat program buku alamat, selanjutnya adalah membuat halaman login, n
 ![13](https://user-images.githubusercontent.com/62319995/88672848-25157080-d112-11ea-929f-98761353f7a2.JPG)
 
 Halaman login yang telah dibuat seharusnya menjadi seperti ini : 
-gambar login
+
+![login](https://user-images.githubusercontent.com/62319995/88676472-4d9f6980-d116-11ea-896a-7ad34bf31d27.JPG)
 
 dan button "masuk" jika username dan password terdaftar maka akan dapat mengakses buku alamat tersebut, namun routing tidak berhasil, dan terjadi eror, sehingga saat localhost:4200 aktif maka akan otomatis masuk ke dalam aplikasi buku alamat". Sehingga saya tidak bisa mengakses login form.
 
